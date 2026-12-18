@@ -16,6 +16,7 @@ LINE = (
 def main() -> None:
     assert 1 <= len(LINE) <= 160, len(LINE)
     assert "\n" not in LINE
+    assert LINE.strip() == LINE and LINE.strip(), "gate: not whitespace-only"
     try:
         os.makedirs("/output", exist_ok=True)
         target = "/output/entry.txt"
